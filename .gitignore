@@ -1,0 +1,6 @@
+# Survey microdata is not redistributed
+data/raw/
+*.dta
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

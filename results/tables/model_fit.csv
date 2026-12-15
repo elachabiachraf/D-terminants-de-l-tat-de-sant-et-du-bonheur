@@ -1,0 +1,9 @@
+model,statistic,value
+Model 1 logit,N,2594
+Model 1 logit,McFadden pseudo R2,0.156
+Model 1 logit,AUC,0.761
+Model 1 logit,Correctly classified (cut-off 0.5),0.737
+Model 1 logit,Chi2 poor health x BMI class (p-value),97.5 (5.4e-21)
+Model 2 ordered logit,N,2594
+Model 2 ordered logit,p-value of smoking in full model,0.665
+Model 2 ordered logit,Chi2 happiness x poor health (p-value),211.2 (1.6e-45)
